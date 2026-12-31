@@ -2,12 +2,12 @@
   const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const GH_REPO = 'ishanmlaaick-ops/Sonix';
   const FALLBACK_RELEASE = {
-    tag: 'v1.1.4',
-    sizeMb: '16.6 MB',
-    downloads: 28,
-    apkUrl: 'https://github.com/ishanmlaaick-ops/Sonix/releases/download/v1.1.4/Sonix.apk',
-    releaseUrl: 'https://github.com/ishanmlaaick-ops/Sonix/releases/tag/v1.1.4',
-    published: 'Dec 11, 2026'
+    tag: 'v2.0.0',
+    sizeMb: '23.0 MB',
+    downloads: 0,
+    apkUrl: 'https://github.com/ishanmlaaick-ops/Sonix/releases/download/v2.0.0/Sonix.apk',
+    releaseUrl: 'https://github.com/ishanmlaaick-ops/Sonix/releases/tag/v2.0.0',
+    published: 'Dec 31, 2026'
   };
 
   // Original sample catalog for the interactive demo player & search lab
@@ -76,7 +76,8 @@
     const draw = () => {
       tick += 0.012;
       ctx.clearRect(0, 0, w, h);
-      // Soft diagonal soundwave ribbons
+      const activeHex = getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#24FB5D';
+      // Soft diagonal soundwave ribbons tinted dynamically by active accent
       for (let i = 0; i < 3; i += 1) {
         ctx.beginPath();
         const baseY = h * (0.46 + i * 0.11);
@@ -85,10 +86,12 @@
           if (x === 0) ctx.moveTo(x, y);
           else ctx.lineTo(x, y);
         }
-        ctx.strokeStyle = `rgba(110, 231, 200, ${0.09 - i * 0.022})`;
+        ctx.globalAlpha = 0.11 - i * 0.025;
+        ctx.strokeStyle = activeHex;
         ctx.lineWidth = 1.4;
         ctx.stroke();
       }
+      ctx.globalAlpha = 1;
       rafId = requestAnimationFrame(draw);
     };
     resize();
@@ -369,11 +372,39 @@
     });
   });
 
+  // ---------- Dynamic Accent Preview Swatches (matches in-app Settings) ----------
+  function hexToRgba(hex, alpha) {
+    const clean = hex.replace('#', '');
+    const r = parseInt(clean.slice(0, 2), 16);
+    const g = parseInt(clean.slice(2, 4), 16);
+    const b = parseInt(clean.slice(4, 6), 16);
+    return `rgba(${r}, ${g}, ${b}, ${alpha})`;
+  }
+  document.querySelectorAll('[data-accent]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const col = btn.dataset.accent;
+      if (!col) return;
+      const root = document.documentElement.style;
+      root.setProperty('--accent', col);
+      root.setProperty('--accent-dim', hexToRgba(col, 0.14));
+      root.setProperty('--accent-faint', hexToRgba(col, 0.06));
+      root.setProperty('--accent-edge', hexToRgba(col, 0.34));
+      document.querySelectorAll('[data-accent]').forEach((b) => b.classList.toggle('active', b === btn));
+      const metaTheme = document.querySelector('meta[name="theme-color"]');
+      if (metaTheme) metaTheme.setAttribute('content', '#040705');
+      showToast(`Accent switched to ${btn.title || col}`);
+    });
+  });
+
   // ---------- Live GitHub Release Sync (non-blocking, safe fallback) ----------
   function applyRelease(info) {
     document.querySelectorAll('[data-rel-tag]').forEach((el) => { el.textContent = info.tag; });
     document.querySelectorAll('[data-rel-size]').forEach((el) => { el.textContent = info.sizeMb; });
-    document.querySelectorAll('[data-rel-dl]').forEach((el) => { el.textContent = `${info.downloads} downloads`; });
+    if (info.downloads > 0) {
+      document.querySelectorAll('[data-rel-dl]').forEach((el) => { el.textContent = `${info.downloads} downloads`; });
+    } else {
+      document.querySelectorAll('[data-rel-dl]').forEach((el) => { el.textContent = 'Direct GitHub CDN'; });
+    }
     document.querySelectorAll('[data-rel-apk]').forEach((el) => { el.href = info.apkUrl; });
     document.querySelectorAll('[data-rel-page]').forEach((el) => { el.href = info.releaseUrl; });
   }
