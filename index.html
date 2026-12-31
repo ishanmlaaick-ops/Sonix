@@ -2,18 +2,18 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Sonix — Free Ad-Free Music, Podcasts &amp; Turbo Downloads for Android</title>
-  <meta name="description" content="Download Sonix v2.0.0 APK for Android. Spotify-style on-device recommendations, Smart Mix radio, 3-mode Home showcase, turbo offline downloads, podcasts &amp; audiobooks, synced lyrics, and 100% ad-free." />
-  <meta property="og:title" content="Sonix v2.0.0 — Music tailored to you." />
-  <meta property="og:description" content="Ad-free Android music &amp; podcast player with Smart Mix radio, 3D Orbit Spinner, turbo offline downloads, synced lyrics &amp; dynamic accents. Free APK." />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Sonix — Sound That Moves With You | v2.0.0 Android APK</title>
+  <meta name="description" content="Download Sonix v2.0.0 APK for Android. Spotify-style on-device recommendations, 1-tap Smart Mix radio, 3D Orbit Spinner, turbo 3×8 offline downloads, podcasts &amp; audiobooks, synced lyrics, and zero ads." />
+  <meta property="og:title" content="Sonix v2.0.0 — Sound that moves with you." />
+  <meta property="og:description" content="Ad-free Android music &amp; podcast player with R2 Harmonic Sunburst motion, Smart Mix radio, turbo offline downloads &amp; dynamic accents." />
   <meta property="og:image" content="https://ishanmlaaick-ops.github.io/Sonix/og-card.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Sonix v2.0.0 — Music tailored to you." />
-  <meta name="twitter:description" content="Free ad-free Android music, podcasts &amp; audiobooks. Download verified APK straight from GitHub Releases." />
+  <meta name="twitter:title" content="Sonix v2.0.0 — Sound that moves with you." />
+  <meta name="twitter:description" content="Download verified Sonix.apk (23.0 MB) straight from GitHub Releases. Free, ad-free, Android 7.0+." />
   <meta name="twitter:image" content="https://ishanmlaaick-ops.github.io/Sonix/og-card.png" />
   <meta name="theme-color" content="#040705" />
   <link rel="icon" href="favicon.png" type="image/png" />
@@ -21,8 +21,8 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Original minimal SVG icon sprite -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <!-- Inline Lucide-style SVG icon sprite (zero emoji, zero external icon fonts) -->
+  <svg width="0" height="0" class="sr-sprite" aria-hidden="true">
     <defs>
       <symbol id="ic-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/>
@@ -36,17 +36,17 @@
       <symbol id="ic-pause" viewBox="0 0 24 24" fill="currentColor">
         <rect x="6.5" y="5" width="4" height="14" rx="1"/><rect x="13.5" y="5" width="4" height="14" rx="1"/>
       </symbol>
-      <symbol id="ic-prev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M6 6v12"/><path d="M18 6l-8 6 8 6z" fill="currentColor" stroke="none"/>
+      <symbol id="ic-prev" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M6 6h2v12H6zM18 6l-8 6 8 6z"/>
       </symbol>
-      <symbol id="ic-next" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M18 6v12"/><path d="M6 6l8 6-8 6z" fill="currentColor" stroke="none"/>
+      <symbol id="ic-next" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M16 6h2v12h-2zM6 6l8 6-8 6z"/>
       </symbol>
-      <symbol id="ic-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M12 20s-7-4.5-8.6-8.7C2 7.7 4.6 4.5 8 4.5c1.9 0 3.3 1 4 2.3.7-1.3 2.1-2.3 4-2.3 3.4 0 6 3.2 4.6 6.8C19 15.5 12 20 12 20z"/>
+      <symbol id="ic-volume" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
       </symbol>
-      <symbol id="ic-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/>
+      <symbol id="ic-mute" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="m22 9-6 6"/><path d="m16 9 6 6"/>
       </symbol>
       <symbol id="ic-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
         <path d="M4 7h16M4 12h16M4 17h16"/>
@@ -54,72 +54,88 @@
       <symbol id="ic-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
         <path d="m6 6 12 12M18 6 6 18"/>
       </symbol>
-      <symbol id="ic-waves" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-        <circle cx="12" cy="12" r="2"/><path d="M7.8 7.8a6 6 0 0 0 0 8.4M16.2 7.8a6 6 0 0 1 0 8.4M4.9 4.9a10 10 0 0 0 0 14.2M19.1 4.9a10 10 0 0 1 0 14.2"/>
+      <symbol id="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/>
       </symbol>
-      <symbol id="ic-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="m12 3 9 5-9 5-9-5 9-5z"/><path d="m3 13 9 5 9-5"/><path d="m3 18 9 5 9-5"/>
+      <symbol id="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m5 12 5 5 9-10"/>
       </symbol>
-      <symbol id="ic-offline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M12 4v10"/><path d="m8 10 4 4 4-4"/><rect x="4" y="17" width="16" height="4" rx="1"/>
+      <symbol id="ic-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/>
       </symbol>
-      <symbol id="ic-sliders" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-        <path d="M6 4v16M12 4v16M18 4v16"/><circle cx="6" cy="9" r="2" fill="currentColor"/><circle cx="12" cy="15" r="2" fill="currentColor"/><circle cx="18" cy="11" r="2" fill="currentColor"/>
+      <symbol id="ic-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/>
       </symbol>
-      <symbol id="ic-radio" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M12 3v3M12 18v3"/>
+      <symbol id="ic-podcast" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="11" r="2.5"/><path d="M7.5 16a6.5 6.5 0 1 1 9 0"/><path d="M12 14v8M9 22h6"/>
+      </symbol>
+      <symbol id="ic-lyrics" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <path d="M4 7h16M4 12h11M4 17h14"/>
+      </symbol>
+      <symbol id="ic-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3z"/>
       </symbol>
       <symbol id="ic-github" viewBox="0 0 24 24" fill="currentColor">
         <path d="M12 2a10 10 0 0 0-3.16 19.49c.5.1.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.5 9.5 0 0 1 12 6.8c.85 0 1.7.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/>
       </symbol>
-      <symbol id="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/>
+      <symbol id="ic-orbit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(-18 12 12)"/><circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none"/>
+      </symbol>
+      <symbol id="ic-arc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <path d="M4 17a8 8 0 0 1 16 0"/><path d="M7.5 17a4.5 4.5 0 0 1 9 0"/>
+      </symbol>
+      <symbol id="ic-cards" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+        <rect x="4" y="6" width="16" height="12" rx="3"/>
+      </symbol>
+      <symbol id="ic-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
       </symbol>
     </defs>
   </svg>
 
-  <!-- Scroll Progress Rail -->
+  <!-- Subtle organic monochrome film grain overlay (human-crafted matte texture) -->
+  <div class="grain-layer" aria-hidden="true"></div>
+
+  <!-- Live Scroll Progress Rail -->
   <div class="scroll-rail" aria-hidden="true"><span></span></div>
 
-  <!-- Navigation -->
-  <header class="site-nav">
+  <!-- ACT 0: Choreographed R2 Harmonic Sunburst Preloader (0.85s, click to skip) -->
+  <div class="preloader" id="preloader" role="button" tabindex="0" aria-label="Skip intro animation">
+    <div class="preloader-inner">
+      <div class="preloader-mark">
+        <svg class="sunburst-svg" id="preloaderSunburst" viewBox="0 0 120 120" width="84" height="84" aria-hidden="true"></svg>
+        <span class="preloader-word">Sonix</span>
+      </div>
+      <div class="preloader-sub">Music tailored to <em>you.</em></div>
+    </div>
+  </div>
+
+  <!-- Floating Glass Matte Navigation -->
+  <header class="site-nav" id="siteNav">
     <div class="container nav-inner">
       <a class="brand" href="#top" aria-label="Sonix Home">
-        <svg class="sunburst-mark" viewBox="0 0 64 64" width="28" height="28" aria-hidden="true">
-          <g transform="translate(32,32)">
-            <rect x="-2.1" y="-27" width="4.2" height="17" rx="2.1" fill="#F5FBF6" class="sb-ray" style="--ri:0"/>
-            <rect x="-1.7" y="-21" width="3.4" height="11" rx="1.7" fill="var(--accent)" transform="rotate(30)" class="sb-ray" style="--ri:1"/>
-            <rect x="-2.1" y="-25" width="4.2" height="15" rx="2.1" fill="#F5FBF6" transform="rotate(60)" class="sb-ray" style="--ri:2"/>
-            <rect x="-1.7" y="-19.5" width="3.4" height="9.5" rx="1.7" fill="var(--accent)" transform="rotate(90)" class="sb-ray" style="--ri:3"/>
-            <rect x="-2.1" y="-27" width="4.2" height="17" rx="2.1" fill="#F5FBF6" transform="rotate(120)" class="sb-ray" style="--ri:4"/>
-            <rect x="-1.7" y="-21.5" width="3.4" height="11.5" rx="1.7" fill="var(--accent)" transform="rotate(150)" class="sb-ray" style="--ri:5"/>
-            <rect x="-2.1" y="-26.5" width="4.2" height="16.5" rx="2.1" fill="#F5FBF6" transform="rotate(180)" class="sb-ray" style="--ri:6"/>
-            <rect x="-1.7" y="-20" width="3.4" height="10" rx="1.7" fill="var(--accent)" transform="rotate(210)" class="sb-ray" style="--ri:7"/>
-            <rect x="-2.1" y="-25" width="4.2" height="15" rx="2.1" fill="#F5FBF6" transform="rotate(240)" class="sb-ray" style="--ri:8"/>
-            <rect x="-1.7" y="-21" width="3.4" height="11" rx="1.7" fill="var(--accent)" transform="rotate(270)" class="sb-ray" style="--ri:9"/>
-            <rect x="-2.1" y="-27" width="4.2" height="17" rx="2.1" fill="#F5FBF6" transform="rotate(300)" class="sb-ray" style="--ri:10"/>
-            <rect x="-1.7" y="-19.8" width="3.4" height="9.8" rx="1.7" fill="var(--accent)" transform="rotate(330)" class="sb-ray" style="--ri:11"/>
-          </g>
-        </svg>
+        <svg class="sunburst-svg nav-sunburst" data-sunburst="mini" viewBox="0 0 64 64" width="28" height="28" aria-hidden="true"></svg>
         <span>Sonix</span>
       </a>
+
       <nav class="nav-links" aria-label="Primary">
-        <a href="#preview">Preview</a>
-        <a href="#discover">Discover</a>
+        <a href="#experience">Experience</a>
+        <a href="#motion">Motion Lab</a>
+        <a href="#lyrics-lab">Quote Studio</a>
         <a href="#features">Features</a>
-        <a href="#changelog">Releases</a>
         <a href="#download">Download</a>
       </nav>
+
       <div class="nav-actions">
-        <a class="btn btn-ghost btn-sm hide-sm" href="https://github.com/ishanmlaaick-ops/Sonix" target="_blank" rel="noopener">
-          <svg class="icon"><use href="#ic-github"/></svg>
-          <span>GitHub</span>
-        </a>
-        <a class="btn btn-primary btn-sm" data-rel-apk href="https://github.com/ishanmlaaick-ops/Sonix/releases/download/v2.0.0/Sonix.apk">
+        <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="false" aria-label="Toggle live ambient sound">
+          <svg class="icon" id="soundIcon"><use href="#ic-mute"/></svg>
+          <span class="hide-sm" id="soundLabel">Sound Off</span>
+        </button>
+        <a class="btn btn-primary btn-sm magnetic" data-rel-apk href="https://github.com/ishanmlaaick-ops/Sonix/releases/download/v2.0.0/Sonix.apk">
           <svg class="icon"><use href="#ic-download"/></svg>
           <span>Get APK</span>
         </a>
-        <button class="burger" id="burgerBtn" type="button" aria-label="Toggle menu" aria-expanded="false">
+        <button class="burger" id="burgerBtn" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
           <svg class="icon"><use href="#ic-menu"/></svg>
         </button>
       </div>
@@ -127,390 +143,456 @@
   </header>
 
   <div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
-    <a href="#preview">Preview</a>
-    <a href="#discover">Discover</a>
+    <a href="#experience">Interactive Experience</a>
+    <a href="#motion">Motion Lab</a>
+    <a href="#lyrics-lab">Lyric Quote Studio</a>
     <a href="#features">Features</a>
-    <a href="#changelog">Releases</a>
-    <a href="#download">Download APK</a>
+    <a href="#releases">Releases</a>
+    <a href="#download">Download Sonix.apk</a>
     <a href="https://github.com/ishanmlaaick-ops/Sonix" target="_blank" rel="noopener">GitHub Repository</a>
   </div>
 
   <main id="top">
-    <!-- HERO: One big line, one primary button + 3D Glass Coverflow Stage -->
-    <section class="hero" id="preview">
-      <canvas class="ambient-canvas" id="ambientCanvas" aria-hidden="true"></canvas>
-      <div class="hero-glow" aria-hidden="true"></div>
+    <!-- ACT 1: CINEMATIC LIVE MOTION HERO -->
+    <section class="hero">
+      <canvas class="stage-canvas" id="stageCanvas" aria-hidden="true"></canvas>
+      <div class="hero-ambient" aria-hidden="true"></div>
 
-      <div class="container">
+      <div class="container hero-grid">
         <div class="hero-copy">
           <a class="hero-pill" data-rel-page href="https://github.com/ishanmlaaick-ops/Sonix/releases/tag/v2.0.0" target="_blank" rel="noopener">
-            <span class="pulse-dot" aria-hidden="true"></span>
+            <span class="pill-dot" aria-hidden="true"></span>
             <span data-rel-tag>v2.0.0</span>
-            <span>final release · free APK</span>
+            <span>Final Release · Free APK</span>
           </a>
 
-          <h1 class="t-display hero-title">
-            <span class="reveal-word" style="--wi:0">Music</span>
-            <span class="reveal-word" style="--wi:1">tailored</span>
-            <span class="reveal-word" style="--wi:2">to</span>
-            <span class="reveal-word t-serif" style="--wi:3">you.</span>
+          <h1 class="t-display hero-title" aria-label="Sound that moves with you.">
+            <span class="mask-line"><span class="mask-word" style="--wi:0" aria-hidden="true">Sound that</span></span>
+            <span class="mask-line"><span class="mask-word" style="--wi:1" aria-hidden="true">moves with <em class="serif-accent">you.</em></span></span>
           </h1>
 
           <p class="t-body hero-sub">
-            Ad-free streaming, 1-tap Smart Mix radio, turbo 3×8 offline downloads, podcasts &amp; 1–2 hr audiobooks, synced lyrics, and zero bloat — engineered in Kotlin &amp; Compose.
+            Zero-ad Android music &amp; podcast player with Spotify-style on-device taste learning, 1-tap Smart Mix radio, 3D Orbit Spinner, and turbo 3×8 offline downloads.
           </p>
 
           <div class="hero-cta-row">
-            <a class="btn btn-primary" data-rel-apk href="https://github.com/ishanmlaaick-ops/Sonix/releases/download/v2.0.0/Sonix.apk">
+            <a class="btn btn-primary magnetic" data-rel-apk href="https://github.com/ishanmlaaick-ops/Sonix/releases/download/v2.0.0/Sonix.apk">
               <svg class="icon"><use href="#ic-download"/></svg>
               <span>Download Sonix.apk</span>
-              <svg class="icon arrow"><use href="#ic-arrow"/></svg>
+              <svg class="icon arrow-nudge"><use href="#ic-arrow"/></svg>
             </a>
-            <button class="btn btn-ghost" type="button" data-open-install>
-              <span>Install guide</span>
+            <button class="btn btn-ghost magnetic" type="button" data-open-install>
+              <span>Install Guide</span>
             </button>
           </div>
 
-          <p class="hero-meta">
-            Android 7.0+ (API 24–35) &middot; <span data-rel-size>23.0 MB</span> &middot; <span data-rel-dl>Direct GitHub CDN</span> &middot; Zero Ads
-          </p>
+          <div class="hero-meta">
+            <span>Android 7.0–15</span>
+            <i aria-hidden="true"></i>
+            <span data-rel-size>23.0 MB</span>
+            <i aria-hidden="true"></i>
+            <span data-rel-dl>Direct GitHub CDN</span>
+            <i aria-hidden="true"></i>
+            <span>No Ads</span>
+          </div>
 
-          <div class="accent-swatches" role="group" aria-label="Preview dynamic app accent color">
-            <span class="swatch-label">Accent</span>
-            <button class="swatch active" type="button" data-accent="#24FB5D" style="--sw:#24FB5D" title="Emerald" aria-label="Emerald accent"></button>
-            <button class="swatch" type="button" data-accent="#22D3EE" style="--sw:#22D3EE" title="Cyan" aria-label="Cyan accent"></button>
-            <button class="swatch" type="button" data-accent="#4F8CFF" style="--sw:#4F8CFF" title="Sapphire" aria-label="Sapphire accent"></button>
-            <button class="swatch" type="button" data-accent="#FB7185" style="--sw:#FB7185" title="Rose" aria-label="Rose accent"></button>
-            <button class="swatch" type="button" data-accent="#FBBF24" style="--sw:#FBBF24" title="Amber" aria-label="Amber accent"></button>
-            <button class="swatch" type="button" data-accent="#FF7A59" style="--sw:#FF7A59" title="Coral" aria-label="Coral accent"></button>
-            <button class="swatch" type="button" data-accent="#E8F0EC" style="--sw:#E8F0EC" title="Pearl" aria-label="Pearl accent"></button>
+          <!-- Live 8-Accent Theme Switcher (matches SONIX_ACCENT_PRESETS in app & re-themes both!) -->
+          <div class="accent-bar" role="group" aria-label="Preview 8 dynamic Sonix accent colors">
+            <span class="accent-bar-label">Theme</span>
+            <button class="swatch active" type="button" data-accent="#24FB5D" style="--sw:#24FB5D" title="Emerald" aria-label="Emerald"></button>
+            <button class="swatch" type="button" data-accent="#22D3EE" style="--sw:#22D3EE" title="Cyan" aria-label="Cyan"></button>
+            <button class="swatch" type="button" data-accent="#4F8CFF" style="--sw:#4F8CFF" title="Sapphire" aria-label="Sapphire"></button>
+            <button class="swatch" type="button" data-accent="#A78BFA" style="--sw:#A78BFA" title="Violet" aria-label="Violet"></button>
+            <button class="swatch" type="button" data-accent="#FB7185" style="--sw:#FB7185" title="Rose" aria-label="Rose"></button>
+            <button class="swatch" type="button" data-accent="#FBBF24" style="--sw:#FBBF24" title="Amber" aria-label="Amber"></button>
+            <button class="swatch" type="button" data-accent="#FF7A59" style="--sw:#FF7A59" title="Coral" aria-label="Coral"></button>
+            <button class="swatch" type="button" data-accent="#E8F0EC" style="--sw:#E8F0EC" title="Pearl" aria-label="Pearl"></button>
           </div>
         </div>
 
-        <!-- 3D Perspective Coverflow Deck -->
-        <div class="deck-stage" id="deckStage" data-skin="glass">
-          <div class="deck-watermark" id="deckWatermark" aria-hidden="true">ORBIT</div>
+        <!-- 3D Tiltable Interactive Sonix v2.0.0 Phone Preview -->
+        <div class="hero-device-wrap" id="heroDeviceWrap">
+          <div class="device-glow" aria-hidden="true"></div>
+          <div class="phone-frame" id="phoneFrame" aria-label="Interactive Sonix v2.0.0 app preview">
+            <div class="phone-notch" aria-hidden="true"></div>
 
-          <div class="deck-viewport" role="region" aria-label="Interactive Sonix player preview">
-            <div class="emblem-plate left" aria-hidden="true"><svg><use href="#ic-waves"/></svg></div>
-            <div class="emblem-plate right" aria-hidden="true"><svg><use href="#ic-waves"/></svg></div>
+            <!-- Live Phone Top Bar -->
+            <div class="phone-header">
+              <div>
+                <div class="ph-eyebrow">GOOD EVENING</div>
+                <div class="ph-brand">Sonix</div>
+              </div>
+              <div class="ph-actions">
+                <button class="ph-smart-pill" id="phoneSmartMix" type="button">
+                  <svg class="sunburst-svg" data-sunburst="pill" viewBox="0 0 64 64" width="14" height="14" aria-hidden="true"></svg>
+                  <span id="smartMixText">Smart Mix</span>
+                </button>
+                <span class="ph-icon-btn" aria-hidden="true"><svg class="icon"><use href="#ic-search"/></svg></span>
+              </div>
+            </div>
 
-            <!-- Card 0 -->
-            <article class="glass-card-3d" data-pos="center" data-track="0">
-              <div class="art-frame is-playing">
-                <svg class="art-svg" viewBox="0 0 280 280" aria-hidden="true">
-                  <defs>
-                    <linearGradient id="g0" x1="0" y1="0" x2="1" y2="1">
-                      <stop offset="0%" stop-color="#0f2b24"/><stop offset="100%" stop-color="#060908"/>
-                    </linearGradient>
-                  </defs>
-                  <rect width="280" height="280" fill="url(#g0)"/>
-                  <circle cx="140" cy="140" r="88" fill="none" stroke="#24FB5D" stroke-opacity="0.28" stroke-width="1.5"/>
-                  <circle cx="140" cy="140" r="58" fill="#24FB5D" fill-opacity="0.14"/>
-                  <circle cx="140" cy="140" r="24" fill="#24FB5D"/>
-                </svg>
-                <div class="cassette-reels"><span class="reel"></span><span class="reel"></span></div>
-                <div class="wave-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                <span class="art-badge">320 kbps</span>
-              </div>
-              <div class="track-meta">
-                <div><div class="track-title">Midnight Glass</div><div class="track-artist">Aria Sen</div></div>
-                <button class="like-btn liked" type="button" aria-label="Save Midnight Glass"><svg class="icon"><use href="#ic-heart"/></svg></button>
-              </div>
-              <div class="scrubber">
-                <div class="scrubber-track" role="slider" aria-label="Track progress" tabindex="0"><div class="scrubber-fill"></div></div>
-                <div class="scrubber-times"><span data-elapsed>1:17</span><span>3:34</span></div>
-              </div>
-              <div class="controls-row">
-                <button class="ctrl-btn" type="button" data-prev aria-label="Previous track"><svg class="icon"><use href="#ic-prev"/></svg></button>
-                <button class="play-btn" type="button" aria-label="Play or pause"><svg class="icon"><use href="#ic-pause"/></svg></button>
-                <button class="ctrl-btn" type="button" data-next aria-label="Next track"><svg class="icon"><use href="#ic-next"/></svg></button>
-              </div>
-            </article>
+            <!-- Filter chips inside phone -->
+            <div class="ph-chips" role="tablist" aria-label="Preview feed filter">
+              <button class="ph-chip active" type="button" data-ph-filter="all">All</button>
+              <button class="ph-chip" type="button" data-ph-filter="music">Music</button>
+              <button class="ph-chip" type="button" data-ph-filter="pod">Podcasts</button>
+              <button class="ph-chip" type="button" data-ph-filter="local">Local</button>
+            </div>
 
-            <!-- Card 1 -->
-            <article class="glass-card-3d" data-pos="right" data-track="1">
-              <div class="art-frame">
-                <svg class="art-svg" viewBox="0 0 280 280" aria-hidden="true">
-                  <rect width="280" height="280" fill="#091512"/>
-                  <path d="M0 190 Q70 90 140 160 T280 120 L280 280 L0 280Z" fill="#24FB5D" fill-opacity="0.22"/>
-                  <path d="M0 210 Q90 120 180 185 T280 155" fill="none" stroke="#24FB5D" stroke-width="2"/>
-                </svg>
-                <div class="cassette-reels"><span class="reel"></span><span class="reel"></span></div>
-                <div class="wave-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                <span class="art-badge">Audius</span>
-              </div>
-              <div class="track-meta">
-                <div><div class="track-title">Mint Horizon</div><div class="track-artist">Kabir Rao</div></div>
-                <button class="like-btn" type="button" aria-label="Save Mint Horizon"><svg class="icon"><use href="#ic-heart"/></svg></button>
-              </div>
-              <div class="scrubber">
-                <div class="scrubber-track" role="slider" aria-label="Track progress" tabindex="0"><div class="scrubber-fill"></div></div>
-                <div class="scrubber-times"><span data-elapsed>0:55</span><span>3:18</span></div>
-              </div>
-              <div class="controls-row">
-                <button class="ctrl-btn" type="button" data-prev aria-label="Previous track"><svg class="icon"><use href="#ic-prev"/></svg></button>
-                <button class="play-btn" type="button" aria-label="Play or pause"><svg class="icon"><use href="#ic-play"/></svg></button>
-                <button class="ctrl-btn" type="button" data-next aria-label="Next track"><svg class="icon"><use href="#ic-next"/></svg></button>
-              </div>
-            </article>
+            <!-- Interactive 3-Mode Top Songs Showcase inside Phone! -->
+            <div class="ph-showcase" id="phoneShowcase" data-mode="orbit">
+              <div class="ph-orbit-ring" aria-hidden="true"></div>
+              <div class="ph-cards" id="phoneCards"></div>
+            </div>
 
-            <!-- Card 2 -->
-            <article class="glass-card-3d" data-pos="back" data-track="2">
-              <div class="art-frame">
-                <svg class="art-svg" viewBox="0 0 280 280" aria-hidden="true">
-                  <rect width="280" height="280" fill="#0b1210"/>
-                  <rect x="46" y="46" width="188" height="188" rx="28" fill="none" stroke="#24FB5D" stroke-opacity="0.35" stroke-width="1.5"/>
-                  <rect x="86" y="86" width="108" height="108" rx="18" fill="#24FB5D" fill-opacity="0.16"/>
-                </svg>
-                <div class="cassette-reels"><span class="reel"></span><span class="reel"></span></div>
-                <div class="wave-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                <span class="art-badge">Offline</span>
-              </div>
-              <div class="track-meta">
-                <div><div class="track-title">Quiet Frequency</div><div class="track-artist">Meera Das</div></div>
-                <button class="like-btn" type="button" aria-label="Save Quiet Frequency"><svg class="icon"><use href="#ic-heart"/></svg></button>
-              </div>
-              <div class="scrubber">
-                <div class="scrubber-track" role="slider" aria-label="Track progress" tabindex="0"><div class="scrubber-fill"></div></div>
-                <div class="scrubber-times"><span data-elapsed>1:08</span><span>4:02</span></div>
-              </div>
-              <div class="controls-row">
-                <button class="ctrl-btn" type="button" data-prev aria-label="Previous track"><svg class="icon"><use href="#ic-prev"/></svg></button>
-                <button class="play-btn" type="button" aria-label="Play or pause"><svg class="icon"><use href="#ic-play"/></svg></button>
-                <button class="ctrl-btn" type="button" data-next aria-label="Next track"><svg class="icon"><use href="#ic-next"/></svg></button>
-              </div>
-            </article>
+            <div class="ph-caption">
+              <div class="ph-cap-title" id="phCapTitle" aria-live="polite">Midnight Drive</div>
+              <div class="ph-cap-artist" id="phCapArtist">Arijit &amp; Echo · Drag to spin</div>
+            </div>
 
-            <!-- Card 3 -->
-            <article class="glass-card-3d" data-pos="left" data-track="3">
-              <div class="art-frame">
-                <svg class="art-svg" viewBox="0 0 280 280" aria-hidden="true">
-                  <rect width="280" height="280" fill="#07100e"/>
-                  <line x1="30" y1="220" x2="250" y2="60" stroke="#24FB5D" stroke-opacity="0.4" stroke-width="2"/>
-                  <line x1="30" y1="180" x2="220" y2="40" stroke="#24FB5D" stroke-opacity="0.2" stroke-width="1.5"/>
-                  <circle cx="190" cy="185" r="44" fill="#24FB5D" fill-opacity="0.18"/>
-                </svg>
-                <div class="cassette-reels"><span class="reel"></span><span class="reel"></span></div>
-                <div class="wave-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                <span class="art-badge">NewPipe</span>
+            <!-- Exact in-app pill + compact mode switcher -->
+            <div class="ph-switcher-row">
+              <button class="ph-top-pill" id="phPlayAll" type="button">Your top <span>songs</span></button>
+              <button class="ph-mode-btn" id="phModeBtn" type="button" aria-label="Switch showcase layout">
+                <svg class="icon" id="phModeIcon"><use href="#ic-orbit"/></svg>
+                <span id="phModeLabel">Orbit</span>
+              </button>
+            </div>
+
+            <!-- Mini compact track grid -->
+            <div class="ph-mini-grid">
+              <div class="ph-mini-tile active"><span class="mt-dot" style="--c1:#143e23;--c2:#061a0e"></span><span>Late Night Drift</span></div>
+              <div class="ph-mini-tile"><span class="mt-dot" style="--c1:#193d35;--c2:#071915"></span><span>Neon Monsoon</span></div>
+            </div>
+
+            <!-- Live waveform + mini player -->
+            <div class="ph-mini-player">
+              <span class="mp-art" id="mpArt"></span>
+              <div class="mp-meta">
+                <strong id="mpTitle">Midnight Drive</strong>
+                <span id="mpSub">Playing via Smart Mix</span>
               </div>
-              <div class="track-meta">
-                <div><div class="track-title">Velvet Static</div><div class="track-artist">Dev Malhotra</div></div>
-                <button class="like-btn" type="button" aria-label="Save Velvet Static"><svg class="icon"><use href="#ic-heart"/></svg></button>
-              </div>
-              <div class="scrubber">
-                <div class="scrubber-track" role="slider" aria-label="Track progress" tabindex="0"><div class="scrubber-fill"></div></div>
-                <div class="scrubber-times"><span data-elapsed>0:52</span><span>3:06</span></div>
-              </div>
-              <div class="controls-row">
-                <button class="ctrl-btn" type="button" data-prev aria-label="Previous track"><svg class="icon"><use href="#ic-prev"/></svg></button>
-                <button class="play-btn" type="button" aria-label="Play or pause"><svg class="icon"><use href="#ic-play"/></svg></button>
-                <button class="ctrl-btn" type="button" data-next aria-label="Next track"><svg class="icon"><use href="#ic-next"/></svg></button>
-              </div>
-            </article>
+              <div class="mp-bars" id="mpBars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+              <button class="mp-play" id="mpPlayBtn" type="button" aria-label="Play or pause preview">
+                <svg class="icon"><use href="#ic-play"/></svg>
+              </button>
+            </div>
+            <div class="ph-progress"><span id="phProgressFill"></span></div>
           </div>
 
-          <!-- Live Now Playing Skin Switcher -->
-          <div class="skin-bar" role="group" aria-label="Switch showcase preview mode">
-            <button class="pill-tab active" type="button" data-skin-btn="glass">Studio Matte</button>
-            <button class="pill-tab" type="button" data-skin-btn="vinyl">Orbit Disc</button>
-            <button class="pill-tab" type="button" data-skin-btn="cassette">Dual Tape</button>
-            <button class="pill-tab" type="button" data-skin-btn="waveform">Waveform</button>
-          </div>
+          <div class="device-hint">Drag showcase to spin · Tap <strong>Orbit</strong> to switch Arc / Orbit / Big</div>
         </div>
       </div>
     </section>
 
-    <!-- Orbital Arc Showcase (scroll-linked rotation) -->
-    <section class="section arc-section">
-      <div class="container">
-        <div class="arc-stage reveal">
-          <div class="arc-ring" id="arcRing" aria-hidden="true">
-            <div class="arc-card" style="--angle:-46deg"><span class="arc-num">01</span><strong>JioSaavn</strong></div>
-            <div class="arc-card" style="--angle:-28deg"><span class="arc-num">02</span><strong>NewPipe</strong></div>
-            <div class="arc-card" style="--angle:-10deg"><span class="arc-num">03</span><strong>Audius</strong></div>
-            <div class="arc-card" style="--angle:10deg"><span class="arc-num">04</span><strong>Jamendo</strong></div>
-            <div class="arc-card" style="--angle:28deg"><span class="arc-num">05</span><strong>Radio</strong></div>
-            <div class="arc-card" style="--angle:46deg"><span class="arc-num">06</span><strong>Local</strong></div>
-          </div>
-          <div class="arc-center-copy">
-            <span class="t-label">Multi-source engine</span>
-            <h2 class="t-section">Every track in one <span class="t-serif">orbit.</span></h2>
-            <p class="t-body">Search once. Sonix queries multiple open audio providers in parallel with smart fallback and Room offline caching.</p>
-          </div>
-        </div>
+    <!-- ACT 2A: SCROLL-LINKED KINETIC MARQUEE BAND -->
+    <section class="marquee-band" aria-hidden="true">
+      <div class="marquee-track" id="marqueeTop">
+        <span>SMART MIX RADIO</span><i></i>
+        <span>3D ORBIT SPINNER</span><i></i>
+        <span>TURBO 3×8 DOWNLOADS</span><i></i>
+        <span>ZERO ADS FOREVER</span><i></i>
+        <span>SMART MIX RADIO</span><i></i>
+        <span>3D ORBIT SPINNER</span><i></i>
+        <span>TURBO 3×8 DOWNLOADS</span><i></i>
+        <span>ZERO ADS FOREVER</span><i></i>
+      </div>
+      <div class="marquee-track reverse" id="marqueeBottom">
+        <span>HARMONIC SUNBURST</span><i></i>
+        <span>PODCAST BOOKMARKS</span><i></i>
+        <span>LYRIC QUOTE CARDS</span><i></i>
+        <span>4×1 STUDIO WIDGET</span><i></i>
+        <span>HARMONIC SUNBURST</span><i></i>
+        <span>PODCAST BOOKMARKS</span><i></i>
+        <span>LYRIC QUOTE CARDS</span><i></i>
+        <span>4×1 STUDIO WIDGET</span><i></i>
       </div>
     </section>
 
-    <!-- Night-to-Day Polarity Scroll Band -->
-    <section class="section polarity-band" id="polarityBand" data-mode="night">
-      <div class="container">
-        <div class="grid-12">
-          <div class="span-12 section-head reveal">
-            <span class="t-label">Made for real hardware</span>
-            <h2 class="t-section">From midnight queues to <span class="t-serif">bright mornings.</span></h2>
-            <p class="t-body">Adaptive glass rendering keeps playback smooth on both flagship Android 14+ phones and budget Android 7.0+ devices.</p>
-          </div>
-          <div class="span-4 reveal">
-            <div class="polarity-card">
-              <div class="polarity-num">03</div>
-              <h3>Home showcase modes</h3>
-              <p class="t-body">Switch right on Home between fanned Arc, momentum 3D Orbit Spinner, and editorial Big Poster cards.</p>
+    <!-- ACT 2B: SCROLL-PINNED 3-ACT FEATURE STORY -->
+    <section class="story-section" id="experience">
+      <div class="container story-grid">
+        <div class="story-steps">
+          <span class="t-label">Live Architecture</span>
+          <h2 class="t-section">Every tap feels <em class="serif-accent">engineered.</em></h2>
+
+          <article class="story-step is-active" data-step="0">
+            <span class="step-idx">01</span>
+            <div>
+              <h3>Spotify-Grade On-Device Taste</h3>
+              <p>Tracks 75%+ completions, likes, downloads, and &lt;18s skips privately on your phone — rotating Top 3 artists, favorite genres, and time-of-day moods so Home never feels repetitive.</p>
+            </div>
+          </article>
+
+          <article class="story-step" data-step="1">
+            <span class="step-idx">02</span>
+            <div>
+              <h3>Turbo 3×8 Parallel Offline Engine</h3>
+              <p>Isolated HTTP/2 download pool fetches 3 songs simultaneously using 8 sliding Range chunks, real-time speed readout, Wi-Fi-only guard, and one-tap Retry / Clear Failed.</p>
+            </div>
+          </article>
+
+          <article class="story-step" data-step="2">
+            <span class="step-idx">03</span>
+            <div>
+              <h3>Long-Form Podcasts &amp; Synced Lyrics</h3>
+              <p>Dedicated 3 min–6 hr audiobook lane with -15s/+30s skip, 1.0×–2.0× speed pill, timestamp bookmarks, SHA-256 lyrics cache, and ±0.5s manual sync offset.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="story-stage-wrap">
+          <div class="story-stage" id="storyStage">
+            <!-- Panel 0: Taste Matrix Visual -->
+            <div class="stage-panel is-active" data-panel="0">
+              <div class="panel-eyebrow">SMART MIX · LIVE WEIGHTS</div>
+              <div class="taste-bars">
+                <div class="tb-row"><span>Play Complete (75%+)</span><strong>+3.5</strong><div class="tb-track"><i style="--w:78%"></i></div></div>
+                <div class="tb-row"><span>Liked Track</span><strong>+5.0</strong><div class="tb-track"><i style="--w:96%"></i></div></div>
+                <div class="tb-row"><span>Offline Save</span><strong>+4.5</strong><div class="tb-track"><i style="--w:88%"></i></div></div>
+                <div class="tb-row"><span>Playlist Add</span><strong>+4.0</strong><div class="tb-track"><i style="--w:82%"></i></div></div>
+                <div class="tb-row neg"><span>Early Skip (&lt;18s)</span><strong>-2.0</strong><div class="tb-track"><i style="--w:42%"></i></div></div>
+              </div>
+              <div class="stage-foot">100% local Room DB · Zero cloud tracking</div>
+            </div>
+
+            <!-- Panel 1: Turbo Download Speed Visual -->
+            <div class="stage-panel" data-panel="1">
+              <div class="panel-eyebrow">HTTP/2 · 3 SONGS × 8 CHUNKS</div>
+              <div class="speed-hero">
+                <span class="speed-num" id="speedCounter">11.8</span>
+                <span class="speed-unit">MB/s</span>
+              </div>
+              <div class="chunk-grid" id="chunkGrid" aria-hidden="true">
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+              <div class="stage-foot">Pre-fetches next 256 KB ~22s before track end</div>
+            </div>
+
+            <!-- Panel 2: Synced Lyrics & Bookmark Timeline -->
+            <div class="stage-panel" data-panel="2">
+              <div class="panel-eyebrow">SYNCED LYRICS · ±0.5s OFFSET</div>
+              <div class="lyric-scroll" id="lyricDemo">
+                <p>No ads breaking the silence</p>
+                <p class="active">Every frequency in its right place</p>
+                <p>Built for midnight drives and focus</p>
+                <p>Your music, your accent, offline.</p>
+              </div>
+              <div class="bm-timeline">
+                <span class="bm-tag">-15s</span>
+                <div class="bm-bar"><i></i><em class="bm-pin" style="left:28%"></em><em class="bm-pin" style="left:64%"></em></div>
+                <span class="bm-tag">+30s</span>
+              </div>
+              <div class="stage-foot">Auto-resumes 1–2 hr audiobooks to the exact second</div>
             </div>
           </div>
-          <div class="span-4 reveal">
-            <div class="polarity-card">
-              <div class="polarity-num">08</div>
-              <h3>Dynamic accent themes</h3>
-              <p class="t-body">Re-theme the entire app instantly with Emerald, Cyan, Sapphire, Rose, Amber, Coral, Pearl, or custom Hue slider.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT 3: INTERACTIVE 12-RAY HARMONIC SUNBURST INSTRUMENT + MOTION CURVE -->
+    <section class="section motion-lab" id="motion">
+      <div class="container grid-12">
+        <div class="span-7 reveal-up">
+          <div class="lab-card spotlight-card">
+            <span class="t-label">Motion Mode · Interactive Instrument</span>
+            <h2 class="t-section" style="margin-top:8px">Play the <em class="serif-accent">Sunburst.</em></h2>
+            <p class="t-body" style="max-width:46ch">Hover, tap, or click the 12 rays of the official R2 Harmonic Sunburst emblem to trigger live pentatonic acoustic chimes and ripple physics (zero external audio files — pure Web Audio).</p>
+
+            <div class="sunburst-playground" id="sunburstPlayground">
+              <svg id="interactiveSunburst" viewBox="0 0 360 360" width="320" height="320" role="img" aria-label="Interactive 12-ray Sonix Harmonic Sunburst"></svg>
+              <div class="sp-readout" id="spReadout">Tap any ray · Harmonic ripple ready</div>
             </div>
           </div>
-          <div class="span-4 reveal">
-            <div class="polarity-card">
-              <div class="polarity-num">23</div>
-              <h3>Clean MB offline APK</h3>
-              <p class="t-body">Zero ads, zero login, bundled Inter typography, Android 7.0–15 support, and a crisp 4×1 home-screen widget.</p>
+        </div>
+
+        <div class="span-5 reveal-up" style="--d:0.08s">
+          <div class="lab-card curve-card spotlight-card">
+            <span class="t-label">Asymmetric Physics</span>
+            <h3 style="font-size:24px;font-weight:600;letter-spacing:-0.025em">No robotic linear eases.</h3>
+            <p class="t-body">Every transition inside Sonix uses an asymmetric expo-out curve — fast attack, long lingering settle — straight from our motion craft system.</p>
+
+            <div class="curve-box">
+              <svg viewBox="0 0 300 180" class="curve-svg" aria-label="Asymmetric ease-out curve">
+                <line x1="24" y1="154" x2="276" y2="154" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+                <line x1="24" y1="24" x2="24" y2="154" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+                <line x1="24" y1="154" x2="276" y2="24" stroke="rgba(255,255,255,0.14)" stroke-dasharray="5 5" stroke-width="1"/>
+                <circle cx="24" cy="154" r="3.5" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="1.2"/>
+                <circle cx="276" cy="24" r="3.5" fill="none" stroke="var(--accent-edge)" stroke-width="1.4"/>
+                <path id="curvePath" class="curve-draw" d="M 24 154 C 52 38, 128 26, 276 24" fill="none" stroke="var(--accent)" stroke-width="3.2" stroke-linecap="round"/>
+                <circle id="curveDotGlow" cx="24" cy="154" r="10" fill="var(--accent)" opacity="0.22"/>
+                <circle id="curveDot" cx="24" cy="154" r="5" fill="#F5FBF6" stroke="var(--accent)" stroke-width="1.8"/>
+              </svg>
+              <div class="curve-meta">
+                <span>cubic-bezier(0.16, 1, 0.3, 1)</span>
+                <button class="curve-replay" id="curveReplayBtn" type="button">Replay</button>
+              </div>
+            </div>
+
+            <div class="curve-specs">
+              <div><strong>120 Hz</strong><span>Preferred frame pacing</span></div>
+              <div><strong>0 Blur</strong><span>Sharp Studio Matte</span></div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Interactive Search Discovery Lab -->
-    <section class="section" id="discover">
+    <!-- ACT 4: NIGHT-TO-DAY POLARITY BAND + LIVE COUNTERS -->
+    <section class="polarity-section" id="polaritySection" data-mode="night">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="t-label">Instant discovery</span>
-          <h2 class="t-section">Type a mood. Hear it <span class="t-serif">offline.</span></h2>
-          <p class="t-body">Try the search bar below to filter how Sonix merges tracks, live radio, and saved offline albums into one clean list.</p>
+        <div class="polarity-head reveal-up">
+          <span class="t-label">Built For Daily Use</span>
+          <h2 class="t-section">Calm at midnight. Sharp in <em class="serif-accent">daylight.</em></h2>
+          <p class="t-body">Engineered in Kotlin &amp; Jetpack Compose with bundled Inter typography, Android 7.0–15 compatibility, and MIUI force-dark protection.</p>
         </div>
 
-        <div class="search-stage reveal">
-          <div class="search-pill">
-            <svg class="icon" style="color:var(--accent)"><use href="#ic-search"/></svg>
-            <input id="labSearch" type="search" placeholder="Search tracks, genres, or sources (e.g. Lo-Fi, Audius)..." aria-label="Search sample catalog" />
-            <span class="search-chip" id="searchChip">ALL</span>
+        <div class="kpi-quad">
+          <div class="kpi-cell reveal-up" style="--d:0.00s">
+            <strong class="kpi-num" data-count="9">09</strong>
+            <span>Audio Sources</span>
           </div>
-
-          <div class="filter-chips" role="group" aria-label="Filter by genre">
-            <button class="pill-tab active" type="button" data-genre="All">All</button>
-            <button class="pill-tab" type="button" data-genre="Chill">Chill</button>
-            <button class="pill-tab" type="button" data-genre="Electronic">Electronic</button>
-            <button class="pill-tab" type="button" data-genre="Lo-Fi">Lo-Fi</button>
-            <button class="pill-tab" type="button" data-genre="Indie">Indie</button>
-            <button class="pill-tab" type="button" data-genre="Radio">Radio</button>
-            <button class="pill-tab" type="button" data-genre="Offline">Offline</button>
+          <div class="kpi-cell reveal-up" style="--d:0.06s">
+            <strong class="kpi-num" data-count="3">03</strong>
+            <span>Hero Showcase Modes</span>
           </div>
-
-          <div class="results-grid" id="resultsGrid"></div>
+          <div class="kpi-cell reveal-up" style="--d:0.12s">
+            <strong class="kpi-num" data-count="8">08</strong>
+            <span>Dynamic Accent Themes</span>
+          </div>
+          <div class="kpi-cell reveal-up" style="--d:0.18s">
+            <strong class="kpi-num" data-count="0">00</strong>
+            <span>Ads or Subscriptions</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Bento Features Grid -->
+    <!-- ACT 5: PEAK DESIGN LIVE LYRIC QUOTE CARD STUDIO -->
+    <section class="section quote-studio" id="lyrics-lab">
+      <div class="container grid-12" style="align-items:center">
+        <div class="span-6 reveal-up">
+          <span class="t-label">Peak Design · Built Into The App</span>
+          <h2 class="t-section" style="margin-top:8px">Share lyrics as studio <em class="serif-accent">posters.</em></h2>
+          <p class="t-body">Inside Sonix v2.0.0, tap Share on any synced lyric line to export a sharp 1080×1080 PNG card matching your active theme. Try typing your own line below and download it directly.</p>
+
+          <label class="studio-label" for="quoteInput">Lyric Line</label>
+          <input id="quoteInput" class="studio-input" type="text" maxlength="110" value="Music hits harder when nothing interrupts it." />
+
+          <div class="studio-presets" role="group" aria-label="Sample lyric lines">
+            <button class="pill-tab active" type="button" data-quote="Music hits harder when nothing interrupts it.">Midnight</button>
+            <button class="pill-tab" type="button" data-quote="Turn the screen off and let the night speak.">Acoustic</button>
+            <button class="pill-tab" type="button" data-quote="Zero ads. Pure sound. Anywhere offline.">Focus</button>
+          </div>
+
+          <button class="btn btn-ghost btn-sm" id="exportCardBtn" type="button" style="margin-top:18px">
+            <svg class="icon"><use href="#ic-download"/></svg>
+            <span>Download PNG Quote Card</span>
+          </button>
+        </div>
+
+        <div class="span-6 reveal-up" style="--d:0.1s">
+          <div class="quote-card-preview" id="quoteCardPreview">
+            <div class="qcp-top">
+              <span class="qcp-bar"></span>
+              <span class="qcp-tag">SONIX · LYRICS</span>
+            </div>
+            <p class="qcp-text" id="qcpText">Music hits harder when nothing interrupts it.</p>
+            <div class="qcp-foot">
+              <div>
+                <strong>Sonix Studio Session</strong>
+                <span>v2.0.0 · Generated live</span>
+              </div>
+              <svg class="sunburst-svg" data-sunburst="card" viewBox="0 0 64 64" width="34" height="34" aria-hidden="true"></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES BENTO -->
     <section class="section" id="features">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="t-label">Engineered in Kotlin &amp; Compose</span>
-          <h2 class="t-section">Quiet surface. Deep <span class="t-serif">control.</span></h2>
+        <div class="section-head reveal-up">
+          <span class="t-label">Everything Included</span>
+          <h2 class="t-section">Quiet surface. Deep <em class="serif-accent">control.</em></h2>
         </div>
 
         <div class="grid-12">
-          <div class="span-7 reveal">
-            <article class="bento-card" style="height:100%">
-              <div class="icon-box"><svg class="icon"><use href="#ic-layers"/></svg></div>
-              <h3>Spotify-Style On-Device Taste Engine</h3>
-              <p class="t-body">Learns from every play, 75%+ completion, like, download, and early skip (&lt;18s) — strictly on your phone. Delivers Smart Mix radio, Top 3 artist blending, Because You Like shelves, and time-of-day fresh discoveries.</p>
-              <div class="chip-list">
-                <span class="chip-item">Smart Mix Radio</span>
-                <span class="chip-item">Skip Penalty</span>
-                <span class="chip-item">Clean Song Filter</span>
-                <span class="chip-item">100% Private</span>
-              </div>
-            </article>
-          </div>
+          <article class="bento-card spotlight-card span-6 reveal-up">
+            <div class="icon-box"><svg class="icon"><use href="#ic-spark"/></svg></div>
+            <h3>Smart Mix &amp; Adaptive Feed</h3>
+            <p class="t-body">1-tap Vibe Radio blends your likes, Top 3 artists, related recommendations, and rotating time-of-day moods while filtering out ringtones, duplicates, and early-skipped tracks.</p>
+          </article>
 
-          <div class="span-5 reveal">
-            <article class="bento-card" style="height:100%">
-              <div class="icon-box"><svg class="icon"><use href="#ic-offline"/></svg></div>
-              <h3>Turbo 3×8 Parallel Downloader</h3>
-              <p class="t-body">Isolated HTTP/2 downloader saves 3 tracks at once with 8 sliding Range chunks, live speed readout, Wi-Fi-only guard, and one-tap Retry / Clear Failed.</p>
-              <div class="chip-list">
-                <span class="chip-item">320 kbps</span>
-                <span class="chip-item">Wi-Fi Only</span>
-                <span class="chip-item">Pre-fetch Next</span>
-              </div>
-            </article>
-          </div>
+          <article class="bento-card spotlight-card span-6 reveal-up" style="--d:0.06s">
+            <div class="icon-box"><svg class="icon"><use href="#ic-bolt"/></svg></div>
+            <h3>Turbo 3×8 Offline &amp; Pre-Fetch</h3>
+            <p class="t-body">Parallel Range downloader saves 3 tracks at once with live KB/s or MB/s readout, Wi-Fi-only guard, Retry / Clear Failed, and automatic 256 KB next-track stream warming.</p>
+          </article>
 
-          <div class="span-4 reveal">
-            <article class="bento-card" style="height:100%">
-              <div class="icon-box"><svg class="icon"><use href="#ic-sliders"/></svg></div>
-              <h3>Podcasts, Audiobooks &amp; Resume</h3>
-              <p class="t-body">Dedicated 3 min–6 hr discovery, -15s / +30s skip, 1.0×–2.0× speed pill, timestamp bookmarks, and exact position resume across restarts.</p>
-            </article>
-          </div>
+          <article class="bento-card spotlight-card span-4 reveal-up">
+            <div class="icon-box"><svg class="icon"><use href="#ic-podcast"/></svg></div>
+            <h3>Podcasts &amp; Audiobooks</h3>
+            <p class="t-body">3 min–6 hr discovery, -15s / +30s skip, 1.0×–2.0× speed pill, timestamp bookmarks, and exact position resume.</p>
+          </article>
 
-          <div class="span-4 reveal">
-            <article class="bento-card" style="height:100%">
-              <div class="icon-box"><svg class="icon"><use href="#ic-radio"/></svg></div>
-              <h3>Synced Lyrics &amp; Quote Cards</h3>
-              <p class="t-body">Collision-free SHA-256 lyrics cache, A-/A+ font sizing, ±0.5s manual sync offset, and 1080×1080 shareable PNG lyric cards.</p>
-            </article>
-          </div>
+          <article class="bento-card spotlight-card span-4 reveal-up" style="--d:0.06s">
+            <div class="icon-box"><svg class="icon"><use href="#ic-lyrics"/></svg></div>
+            <h3>Lyrics, EQ &amp; Audio Engine</h3>
+            <p class="t-body">SHA-256 cached lyrics, A-/A+ size, ±0.5s sync offset, 5-band EQ, Bass Boost, crossfade, gapless, and loudness normalization.</p>
+          </article>
 
-          <div class="span-4 reveal">
-            <article class="bento-card" style="height:100%">
-              <div class="icon-box"><svg class="icon"><use href="#ic-waves"/></svg></div>
-              <h3>Widget, Share &amp; Backup</h3>
-              <p class="t-body">4×1 Studio Matte home-screen widget, Share-to-Sonix links, Bluetooth auto-resume, crossfade, 5-band EQ, and SAF JSON Backup/Restore.</p>
-            </article>
-          </div>
+          <article class="bento-card spotlight-card span-4 reveal-up" style="--d:0.12s">
+            <div class="icon-box"><svg class="icon"><use href="#ic-shield"/></svg></div>
+            <h3>Widget, Share &amp; Backup</h3>
+            <p class="t-body">4×1 Studio Matte widget, Share-to-Sonix YouTube/JioSaavn links, BT auto-resume, and portable JSON Backup/Restore.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Release Changelog -->
-    <section class="section" id="changelog">
+    <!-- RELEASES -->
+    <section class="section" id="releases">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="t-label">Release log</span>
-          <h2 class="t-section">Shipped straight from <span class="t-serif">GitHub.</span></h2>
+        <div class="section-head reveal-up">
+          <span class="t-label">Release Log</span>
+          <h2 class="t-section">Shipped straight from <em class="serif-accent">GitHub.</em></h2>
         </div>
 
         <div class="timeline">
-          <article class="release-row live reveal">
+          <article class="release-row live reveal-up">
             <div>
-              <div class="mono" style="font-size:16px;font-weight:600" data-rel-tag>v2.0.0</div>
-              <div class="t-ui" style="color:var(--ink-mute);margin-top:4px">Dec 31, 2026</div>
+              <div class="mono rel-ver" data-rel-tag>v2.0.0</div>
+              <div class="rel-date">Dec 31, 2026</div>
               <span class="release-tag">LATEST · LIVE</span>
             </div>
             <div>
-              <strong style="font-size:17px">Final Build — Harmonic Sunburst &amp; Adaptive Home</strong>
+              <strong>Final Build — Harmonic Sunburst &amp; Adaptive Home</strong>
               <ul>
-                <li>New 12-ray R2 Harmonic Sunburst launcher/notification icon and unified animated loader across every screen.</li>
-                <li>Spotify-style on-device recommendation engine (Smart Mix pill, Top 3 artist blend, Because You Like, time-of-day fresh mixes, skip penalty).</li>
-                <li>3-mode Top Songs showcase (Arc, 3D Orbit Spinner, Big Poster Deck), podcast deck + bookmarks, 4×1 widget, Share-to-Sonix, and JSON Backup/Restore.</li>
+                <li>Official 12-ray R2 Harmonic Sunburst icon pack and unified animated loader across every screen.</li>
+                <li>Spotify-style on-device personalization, Smart Mix / Vibe Radio pill, and 3-mode Arc / Orbit / Big showcase.</li>
+                <li>Podcast deck &amp; bookmarks, SHA-256 lyrics + quote card PNG, Wi-Fi-only / Retry downloads, 4×1 widget, Share-to-Sonix &amp; JSON backup.</li>
               </ul>
             </div>
-            <a class="btn btn-primary btn-sm" data-rel-apk href="https://github.com/ishanmlaaick-ops/Sonix/releases/download/v2.0.0/Sonix.apk">
+            <a class="btn btn-primary btn-sm magnetic" data-rel-apk href="https://github.com/ishanmlaaick-ops/Sonix/releases/download/v2.0.0/Sonix.apk">
               <svg class="icon"><use href="#ic-download"/></svg>
               <span>Download</span>
             </a>
           </article>
 
-          <article class="release-row reveal">
+          <article class="release-row reveal-up" style="--d:0.06s">
             <div>
-              <div class="mono" style="font-size:16px;font-weight:600">v1.1.4</div>
-              <div class="t-ui" style="color:var(--ink-mute);margin-top:4px">Dec 11, 2026</div>
-              <span class="release-tag next">ARCHIVED</span>
+              <div class="mono rel-ver">v1.1.4</div>
+              <div class="rel-date">Dec 11, 2026</div>
+              <span class="release-tag archived">ARCHIVED</span>
             </div>
             <div>
-              <strong style="font-size:17px">First Public Android APK</strong>
+              <strong>Initial Public Release</strong>
               <ul>
-                <li>Original multi-source streaming player with offline downloads and glassmorphic theme customization.</li>
-                <li>Kept on GitHub Releases for archival rollback if ever needed.</li>
+                <li>Original multi-source streaming APK archived safely on GitHub Releases.</li>
               </ul>
             </div>
             <a class="btn btn-ghost btn-sm" href="https://github.com/ishanmlaaick-ops/Sonix/releases/tag/v1.1.4" target="_blank" rel="noopener">
@@ -521,43 +603,45 @@
       </div>
     </section>
 
-    <!-- Download Hub -->
-    <section class="section" id="download" style="border-bottom:0">
+    <!-- ACT 6: HARDWARE-KEY DOWNLOAD FINALE -->
+    <section class="section download-finale" id="download">
       <div class="container">
-        <div class="download-box reveal">
-          <span class="t-label">Free &amp; open on GitHub</span>
-          <h2 class="t-section">Put Sonix in your <span class="t-serif">pocket.</span></h2>
-          <p class="t-body">Download the official Android APK straight from GitHub Releases. Zero ads, zero paywalls, zero sign-up required.</p>
+        <div class="download-box reveal-up">
+          <div class="dl-glow" aria-hidden="true"></div>
+          <svg class="sunburst-svg dl-sunburst" data-sunburst="hero" viewBox="0 0 120 120" width="58" height="58" aria-hidden="true"></svg>
+          <span class="t-label">Free &amp; Verified Release</span>
+          <h2 class="t-section">Put Sonix in your <em class="serif-accent">pocket.</em></h2>
+          <p class="t-body">One tap downloads the official Android APK straight from GitHub Releases. Zero ads, zero sign-up, zero clutter.</p>
 
-          <div class="quality-row" role="group" aria-label="Choose preferred streaming quality">
-            <button class="pill-tab active" type="button" data-quality="320 kbps High">320 kbps</button>
-            <button class="pill-tab" type="button" data-quality="192 kbps Balanced">192 kbps</button>
-            <button class="pill-tab" type="button" data-quality="96 kbps Saver">96 kbps</button>
+          <div class="hw-cta-wrap">
+            <a class="hw-download-btn magnetic" data-rel-apk href="https://github.com/ishanmlaaick-ops/Sonix/releases/download/v2.0.0/Sonix.apk">
+              <span class="hw-cap">
+                <svg class="icon"><use href="#ic-download"/></svg>
+                <strong>Download Sonix.apk</strong>
+                <span class="hw-badge" data-rel-size>23.0 MB</span>
+              </span>
+            </a>
           </div>
 
-          <div class="hero-cta-row">
-            <a class="btn btn-primary" data-rel-apk href="https://github.com/ishanmlaaick-ops/Sonix/releases/download/v2.0.0/Sonix.apk">
-              <svg class="icon"><use href="#ic-download"/></svg>
-              <span>Download Sonix.apk</span>
-              <svg class="icon arrow"><use href="#ic-arrow"/></svg>
-            </a>
-            <a class="btn btn-ghost" href="https://github.com/ishanmlaaick-ops/Sonix/releases/tag/v2.0.0" target="_blank" rel="noopener">
+          <div class="dl-secondary">
+            <button class="btn btn-ghost btn-sm" type="button" data-open-install>Install Guide</button>
+            <a class="btn btn-ghost btn-sm" href="https://github.com/ishanmlaaick-ops/Sonix/releases/tag/v2.0.0" target="_blank" rel="noopener">
               <svg class="icon"><use href="#ic-github"/></svg>
               <span>Release Notes</span>
             </a>
           </div>
 
           <div class="spec-strip">
-            <div class="spec-cell"><strong data-rel-tag>v2.0.0</strong><span>Live Tag</span></div>
+            <div class="spec-cell"><strong data-rel-tag>v2.0.0</strong><span>Version</span></div>
             <div class="spec-cell"><strong data-rel-size>23.0 MB</strong><span>APK Size</span></div>
             <div class="spec-cell"><strong>API 24–35</strong><span>Android 7+</span></div>
-            <div class="spec-cell"><strong id="qualitySpec">320 kbps High</strong><span>Audio Target</span></div>
+            <div class="spec-cell"><strong>Free</strong><span>Ad-Free</span></div>
           </div>
 
-          <div class="hash-box sha-box" title="Verify APK integrity with SHA-256">
+          <div class="hash-box" title="Verify APK integrity with SHA-256">
             <span class="sha-prefix">SHA-256</span>
             <span class="sha-val">69dccb2f33e5587713dcc5634270486ba1a447f535d893951ee48ab4af0f4340</span>
-            <button class="ctrl-btn" type="button" data-copy="69dccb2f33e5587713dcc5634270486ba1a447f535d893951ee48ab4af0f4340" aria-label="Copy SHA-256 checksum">
+            <button class="copy-btn" type="button" data-copy="69dccb2f33e5587713dcc5634270486ba1a447f535d893951ee48ab4af0f4340" aria-label="Copy SHA-256 checksum">
               <svg class="icon"><use href="#ic-copy"/></svg>
             </button>
           </div>
@@ -572,29 +656,27 @@
       <div class="footer-grid">
         <div>
           <a class="brand" href="#top">
-            <img class="brand-icon" src="sonix-icon.webp" alt="Sonix icon" width="30" height="30" />
+            <svg class="sunburst-svg nav-sunburst" data-sunburst="mini" viewBox="0 0 64 64" width="28" height="28" aria-hidden="true"></svg>
             <span>Sonix</span>
           </a>
-          <p class="t-body" style="max-width:280px;margin-top:12px">Ad-free music, podcasts, turbo offline downloads, and adaptive personalization for Android.</p>
+          <p class="t-body" style="max-width:300px;margin-top:12px">Ad-free music, podcasts, turbo offline downloads &amp; motion-first design for Android.</p>
         </div>
-
         <div class="footer-links">
           <div class="footer-col">
-            <h4>Product</h4>
-            <a href="#preview">Player Preview</a>
-            <a href="#discover">Search Lab</a>
+            <h4>Explore</h4>
+            <a href="#experience">Experience</a>
+            <a href="#motion">Motion Lab</a>
+            <a href="#lyrics-lab">Quote Studio</a>
             <a href="#features">Features</a>
-            <a href="#changelog">Changelog</a>
           </div>
           <div class="footer-col">
-            <h4>Links</h4>
+            <h4>Release</h4>
+            <a href="https://github.com/ishanmlaaick-ops/Sonix/releases/latest" target="_blank" rel="noopener">Latest APK</a>
             <a href="https://github.com/ishanmlaaick-ops/Sonix" target="_blank" rel="noopener">GitHub Repo</a>
-            <a href="https://github.com/ishanmlaaick-ops/Sonix/releases/latest" target="_blank" rel="noopener">Latest Release</a>
             <a href="https://instagram.com/yuki_akumai" target="_blank" rel="noopener">@yuki_akumai</a>
           </div>
         </div>
       </div>
-
       <div class="footer-wordmark" aria-hidden="true">Sonix</div>
     </div>
   </footer>
@@ -603,27 +685,28 @@
   <div class="modal-backdrop" id="installModal" role="dialog" aria-modal="true" aria-labelledby="installTitle">
     <div class="modal-panel">
       <div class="modal-head">
-        <h3 id="installTitle" style="font-size:20px;font-weight:600">Install Sonix on Android</h3>
-        <button class="ctrl-btn" id="closeModalBtn" type="button" aria-label="Close modal">
+        <h3 id="installTitle">Install Sonix on Android</h3>
+        <button class="copy-btn" id="closeModalBtn" type="button" aria-label="Close modal">
           <svg class="icon"><use href="#ic-x"/></svg>
         </button>
       </div>
-      <p class="t-body">Quick three-step sideload straight from the official GitHub release.</p>
+      <p class="t-body">Three quick steps to install the verified GitHub release.</p>
       <div class="modal-steps">
-        <div class="modal-step"><b>1</b><div><strong>Download the APK</strong><p class="t-body">Tap Download Sonix.apk to fetch the verified release from GitHub.</p></div></div>
-        <div class="modal-step"><b>2</b><div><strong>Allow unknown apps</strong><p class="t-body">Open the downloaded file and permit your browser or file manager to install it.</p></div></div>
-        <div class="modal-step"><b>3</b><div><strong>Open and listen</strong><p class="t-body">Launch Sonix, pick your preferred glass theme, and search across all 9 sources.</p></div></div>
+        <div class="modal-step"><b>1</b><div><strong>Download Sonix.apk</strong><p>Tap Download to fetch the 23.0 MB signed APK directly from GitHub CDN.</p></div></div>
+        <div class="modal-step"><b>2</b><div><strong>Allow unknown apps</strong><p>Tap the downloaded file and allow your browser or file manager to install it.</p></div></div>
+        <div class="modal-step"><b>3</b><div><strong>Open &amp; press Smart Mix</strong><p>Launch Sonix, pick your accent theme, and start listening ad-free instantly.</p></div></div>
       </div>
-      <div class="hash-box">
-        <span>https://github.com/ishanmlaaick-ops/Sonix/releases/download/v2.0.0/Sonix.apk</span>
-        <button class="ctrl-btn" type="button" data-copy="https://github.com/ishanmlaaick-ops/Sonix/releases/download/v2.0.0/Sonix.apk" aria-label="Copy APK URL">
+      <div class="hash-box" style="margin-top:16px">
+        <span class="sha-prefix">URL</span>
+        <span class="sha-val">https://github.com/ishanmlaaick-ops/Sonix/releases/download/v2.0.0/Sonix.apk</span>
+        <button class="copy-btn" type="button" data-copy="https://github.com/ishanmlaaick-ops/Sonix/releases/download/v2.0.0/Sonix.apk" aria-label="Copy APK URL">
           <svg class="icon"><use href="#ic-copy"/></svg>
         </button>
       </div>
-      <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:20px">
+      <div class="modal-actions">
         <a class="btn btn-primary btn-sm" data-rel-apk href="https://github.com/ishanmlaaick-ops/Sonix/releases/download/v2.0.0/Sonix.apk">
           <svg class="icon"><use href="#ic-download"/></svg>
-          <span>Download APK</span>
+          <span>Download Now</span>
         </a>
       </div>
     </div>
