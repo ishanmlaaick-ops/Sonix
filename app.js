@@ -4,11 +4,11 @@
   const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const GH_REPO = 'ishanmlaaick-ops/Sonix';
   const FALLBACK_RELEASE = {
-    tag: 'v2.1.1',
-    sizeMb: '23.0 MB',
+    tag: 'v2.3.0',
+    sizeMb: '23.5 MB',
     downloads: 0,
-    apkUrl: 'https://github.com/ishanmlaaick-ops/Sonix/releases/download/v2.1.1/Sonix.apk',
-    releaseUrl: 'https://github.com/ishanmlaaick-ops/Sonix/releases/tag/v2.1.1'
+    apkUrl: 'https://github.com/ishanmlaaick-ops/Sonix/releases/download/v2.3.0/Sonix.apk',
+    releaseUrl: 'https://github.com/ishanmlaaick-ops/Sonix/releases/tag/v2.3.0'
   };
 
   let activeAccentHex = '#24FB5D';
@@ -18,7 +18,7 @@
   const PENTATONIC_HZ = [261.63, 293.66, 329.63, 392.00, 440.00, 523.25, 587.33, 659.25, 783.99, 880.00, 1046.50, 1174.66];
   const NOTE_NAMES = ['C4', 'D4', 'E4', 'G4', 'A4', 'C5', 'D5', 'E5', 'G5', 'A5', 'C6', 'D6'];
 
-  // Curated demo tracks mirroring Sonix v2.1.1 Home showcase
+  // Curated demo tracks mirroring Sonix v2.3.0 Home showcase
   const DEMO_TRACKS = [
     { title: 'Midnight Drive', artist: 'Arijit & Echo', c1: '#1d4d2c', c2: '#06150c', tag: '#1 PICK' },
     { title: 'Neon Monsoon', artist: 'Kabir Rao', c1: '#114742', c2: '#051513', tag: 'TRENDING' },
@@ -864,7 +864,7 @@
     ctx.fillText('Sonix Studio Session', 112, 916);
     ctx.fillStyle = '#98ACA0';
     ctx.font = '400 26px monospace';
-    ctx.fillText('v2.1.1 · Generated live', 112, 960);
+    ctx.fillText('v2.3.0 · Generated live', 112, 960);
 
     // Draw mini R2 Harmonic Sunburst mark
     const cx = 918;
